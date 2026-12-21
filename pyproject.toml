@@ -137,13 +137,16 @@ all-providers = [
 
 # Development dependencies
 dev = [
+    "matplotlib",
+    "bumpver",
+    "import-linter",
     "pytest>=7.4.0",
     "pytest-cov>=4.1.0",
     "pytest-xdist>=3.3.0",
     "pytest-timeout>=2.1.0",
     "pytest-asyncio>=0.21.0",
     "hypothesis>=6.80.0",
-    "ruff>=0.1.0",
+    "ruff==0.17.5",
     "ty",
     "ipython>=8.14.0",
     "ipdb>=0.13.0",
@@ -151,8 +154,8 @@ dev = [
     "xlsxwriter>=3.1.0",  # Excel export testing
     "oandapyV20>=0.7.0",  # OANDA provider tests/imports
     "six>=1.17.0",
+    "ipykernel"
 ]
-
 # Documentation dependencies (MkDocs Material with Picasso theme)
 docs = [
     "mkdocs>=1.6,<2",
